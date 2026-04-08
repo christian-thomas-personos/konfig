@@ -22828,6 +22828,24 @@ __metadata:
   languageName: node
   linkType: hard
 
+"handlebars@npm:^4.7.9":
+  version: 4.7.9
+  resolution: "handlebars@npm:4.7.9"
+  dependencies:
+    minimist: ^1.2.5
+    neo-async: ^2.6.2
+    source-map: ^0.6.1
+    uglify-js: ^3.1.4
+    wordwrap: ^1.0.0
+  dependenciesMeta:
+    uglify-js:
+      optional: true
+  bin:
+    handlebars: bin/handlebars
+  checksum: 22f8105a7e68e81aff2662bb434edf05f757d21d850731d71cec886d69c10cd33d3c43e34b2892968ec62de8241611851d3d0674c8ef324ea3e01dc66262faa9
+  languageName: node
+  linkType: hard
+
 "handler-agent@npm:0.2.0":
   version: 0.2.0
   resolution: "handler-agent@npm:0.2.0"
@@ -27751,7 +27769,7 @@ __metadata:
     find-yarn-workspace-root: ^2.0.0
     fs-extra: ^10.1.0
     globby: 11.1.0
-    handlebars: ^4.7.7
+    handlebars: ^4.7.9
     human-id: ^4.0.0
     ignore: ^5.2.0
     inquirer: ^8.2.5
@@ -27920,7 +27938,7 @@ __metadata:
     got: 12.5.3
     inquirer: 9.1.4
     is-ci: 3.0.1
-    lodash: 4.17.21
+    lodash: 4.18.1
     mime-types: 2.1.35
     mock-fs: 5.2.0
     mock-stdio: 1.0.3
@@ -28702,6 +28720,13 @@ __metadata:
   version: 4.17.21
   resolution: "lodash@npm:4.17.21"
   checksum: d8cbea072bb08655bb4c989da418994b073a608dffa608b09ac04b43a791b12aeae7cd7ad919aa4c925f33b48490b5cfe6c1f71d827956071dae2e7bb3a6b74c
+  languageName: node
+  linkType: hard
+
+"lodash@npm:4.18.1":
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: 757228fc68805c59789e82185135cf85f05d0b2d3d54631d680ca79ec21944ec8314d4533639a14b8bcfbd97a517e78960933041a5af17ecb693ec6eecb99a27
   languageName: node
   linkType: hard
 
