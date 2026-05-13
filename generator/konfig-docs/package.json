@@ -44,7 +44,7 @@
     "konfig-lib": "^1.35.0",
     "lucide-react": "^0.363.0",
     "marked": "^11.1.1",
-    "mermaid": "^10.9.0",
+    "mermaid": "^10.9.6",
     "mobx": "^6.12.0",
     "mobx-persist-store": "^1.1.4",
     "mobx-react-lite": "^4.0.6",
